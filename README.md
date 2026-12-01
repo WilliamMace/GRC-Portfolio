@@ -54,10 +54,10 @@ GRC-Portfolio/
 
 ## About the Author
 
-William Mace is a cybersecurity and GRC professional with 15+ years of IT program management experience in the U.S. Department of Defense. He holds an M.S. in Cybersecurity & Information Assurance and multiple industry certifications including CySA+, PenTest+, AZ-500, and ISC2 CC.
+William Mace is a cybersecurity and GRC professional with IT program management experience in the U.S. Department of Defense. He is pursuing an M.S. in Cybersecurity & Information Assurance at Western Governors University (expected January 2027) and holds industry certifications including CySA+, PenTest+, and ISC2 CC.
 
 - [GitHub Profile](https://github.com/WilliamMace)
-- [LinkedIn](https://www.linkedin.com/in/william-mace-641220343)
+- [LinkedIn](https://www.linkedin.com/in/williamamace)
 
 ---
 
